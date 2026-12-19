@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints
+.env
+node_modules/
+dist/
+data/raw/
+data/processed/
+models/*.joblib
+models/trained/*
+!models/trained/.gitkeep
+models/vectorizers/*
+!models/vectorizers/.gitkeep
+.venv

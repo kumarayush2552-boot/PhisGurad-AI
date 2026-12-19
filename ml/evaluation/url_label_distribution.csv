@@ -1,0 +1,7 @@
+dataset,label_column,label,count,percentage
+PhiUSIIL,label,1,134850,57.189507835195826
+PhiUSIIL,label,0,100945,42.810492164804174
+Federated_Train,label,1,511837,50.22569509181866
+Federated_Train,label,0,507237,49.77430490818135
+Federated_Test,label,1,56875,50.22873392680515
+Federated_Test,label,0,56357,49.77126607319486

@@ -1,0 +1,5 @@
+dataset,label_column,label,count,percentage
+Champa,label,0,108612,53.52533301793344
+Champa,label,1,94305,46.47466698206656
+MeAJOR,label,0,60650,55.80398218689043
+MeAJOR,label,1,48034,44.19601781310957
