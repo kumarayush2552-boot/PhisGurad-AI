@@ -1,0 +1,6 @@
+fastapi
+joblib
+numpy
+pandas
+pytest
+httpx

@@ -73,6 +73,23 @@ npm run dev
 
 Vite serves the frontend at `http://localhost:5173`. The frontend calls the API at `http://127.0.0.1:8000`.
 
+## Run checks locally
+
+Install the development dependencies and run the API tests from the repository root:
+
+```powershell
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+```
+
+Build the frontend to verify it compiles:
+
+```powershell
+cd frontend
+npm ci
+npm run build
+```
+
 ## API endpoints
 
 | Method | Endpoint | Purpose |
