@@ -118,3 +118,7 @@ models/       Local trained models; excluded from Git
 notebooks/    Exploratory and evaluation notebooks
 tests/        Test directory
 ```
+
+## Maintainer
+
+Maintained by [@kumarayush2552-boot](https://github.com/kumarayush2552-boot).
